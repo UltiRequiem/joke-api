@@ -1,5 +1,12 @@
 # 🎭 The Joke API
 
+> [!NOTE]
+> **This project is archived.** It was built to explore Deno and Deno Deploy.
+> Deno Deploy is shutting down and development of the Deno runtime is being
+> wound down, so `https://joke.deno.dev` should not be relied on. The code is a
+> small HTTP API, so it should not be hard to run it on another runtime such as
+> Node.js (not tested).
+
 ![CI](https://github.com/UltiRequiem/joke/workflows/CI/badge.svg)
 [![Code Coverage](https://codecov.io/gh/ultirequiem/joke-api/branch/main/graph/badge.svg)](https://codecov.io/gh/ultirequiem/joke-api)
 [![Deno Deploy](https://img.shields.io/badge/Deno-Deploy-00ADD8?logo=deno)](https://joke.deno.dev)
